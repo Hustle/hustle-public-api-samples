@@ -170,7 +170,7 @@ client.set_httpx_client(httpx.Client(base_url="https://api.example.com", proxies
 ```
 
 ## Building this package
-This project uses [Poetry](https://python-poetry.org/) to manage dependencies  and packaging.  Here are the basics:
+This project uses [Poetry](https://python-poetry.org/) to manage dependencies  and packaging.  It requires Python 3.10 or newer.  Here are the basics:
 
 If you want to install this client into another project then:
 1. If that project **is using Poetry**, you can simply do `poetry add <path-to-this-client>` from that project
